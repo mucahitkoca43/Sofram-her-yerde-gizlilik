@@ -1,0 +1,1 @@
+# Sofram-her-yerde-gizlilik
